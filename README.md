@@ -1,5 +1,24 @@
 # The Legend of Zelda: The Wind Waker HD — verified decompilation
 
+> This fork holds the findings made for [Wind Waker HD Revamped](https://github.com/SomeoneIsWorking/ZeldaWWHDRecomp),
+> which pins its branch `port`: [what the game does](docs/game-behaviour.md) and [prior art](docs/prior-art.md).
+> The decompiled source is the work of [ZeldaWWHDDecomp/wwhd](https://github.com/ZeldaWWHDDecomp/wwhd), unchanged.
+> The additions were built with AI assistance (Claude and other LLMs).
+
+## Progress
+
+<!-- progress -->
+Of 39,713 functions the recompiler finds (9,406,420 bytes of code):
+
+| | Functions | Share | Share of code bytes |
+|---|---:|---:|---:|
+| Verified C++ | 38,831 | 97.8% | 97.0% |
+| Named | 38,924 | 98.0% | 97.2% |
+| Mentioned in `docs/` | 4,243 | 10.7% | 30.5% |
+<!-- /progress -->
+
+Counted by `tools/progress.py`.
+
 A decompilation of the game code of *The Wind Waker HD* (Wii U, USA, version 0, `cking.rpx`),
 written function by function alongside the native port
 [ZeldaWWHDRecomp](https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp).
